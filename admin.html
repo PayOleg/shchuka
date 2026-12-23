@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Админка | Щука и ель</title>
+<meta name="description" content="Брони, цены и закрытые даты.">
+<meta property="og:title" content="Админка | Щука и ель">
+<meta property="og:description" content="Брони, цены и закрытые даты.">
+<meta property="og:image" content="https://payoleg.github.io/shchuka-i-el/assets/og.png">
+<meta name="theme-color" content="#12302a">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+</head>
+<body class="p-admin">
+<script>UI.header('admin')</script>
+<main id="main">
+<section class="wrap head admin-h"><div><h1>Админка</h1><p class="lead">Так базу видит владелец. Это демо: пароля нет, изменения видны только в вашем браузере.</p></div><button class="btn btn-line" type="button" id="reset">Вернуть пример</button></section>
+<section class="wrap" id="stats"></section>
+<section class="wrap adm"><h2>Занятость на 14 дней</h2><div class="grid-wrap" id="grid" tabindex="0" role="region" aria-label="Занятость домиков"></div>
+<p class="grid-key"><span class="k-c">подтверждена</span><span class="k-n">ждёт ответа</span><span class="k-x">закрыто вами</span></p></section>
+<section class="wrap adm"><div class="sec-h"><h2>Брони</h2><div class="tabs" id="tabs" role="group" aria-label="Какие брони показать"></div></div><div id="orders"></div></section>
+<section class="wrap adm adm-2"><div><h2>Цены за ночь</h2><div id="prices"></div></div>
+<div><h2>Закрыть даты</h2><p>Например, на ремонт или для своих. На сайте эти ночи станут занятыми.</p><label class="lab" for="c-cabin">Домик</label><select id="c-cabin"></select><div id="c-cal"></div><button class="btn" type="button" id="c-go" disabled>Закрыть даты</button><p id="c-msg" class="note" aria-live="polite"></p><ul id="closed" class="closed"></ul></div></section>
+<div class="toast" id="toast" role="status"></div>
+</main>
+<script>UI.footer()</script>
+<script src="js/admin.js"></script>
+</body>
+</html>

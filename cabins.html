@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Домики и цены | Щука и ель</title>
+<meta name="description" content="Домики у озера на 2–8 гостей. Фильтр по датам, числу гостей и цене.">
+<meta property="og:title" content="Домики и цены | Щука и ель">
+<meta property="og:description" content="Домики у озера на 2–8 гостей. Фильтр по датам, числу гостей и цене.">
+<meta property="og:image" content="https://payoleg.github.io/shchuka-i-el/assets/og.png">
+<meta name="theme-color" content="#12302a">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+</head>
+<body class="p-cabins">
+<script>UI.header('cabins')</script>
+<main id="main">
+<section class="wrap head"><h1>Домики</h1><p class="lead" id="sum" aria-live="polite"></p></section>
+<div class="wrap"><div class="search search-flat">
+  <div id="f-dates" class="field"></div><div id="f-guests" class="field"></div>
+  <div class="field"><label for="f-max"><small>Цена за ночь</small><b id="f-max-t"></b></label><input id="f-max" type="range" min="4000" max="13000" step="500" value="13000"></div>
+  <button class="btn btn-line" type="button" id="f-reset">Сбросить</button>
+</div></div>
+<section class="wrap list" id="list"></section>
+</main>
+<script>UI.footer()</script>
+<script src="js/cabins.js"></script>
+</body>
+</html>

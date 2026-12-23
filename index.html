@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Щука и ель: домики в лесу у озера</title>
+<meta name="description" content="Пять домиков в лесу у озера, баня на дровах, лодки. Выберите даты и забронируйте онлайн.">
+<meta property="og:title" content="Щука и ель: домики в лесу у озера">
+<meta property="og:description" content="Пять домиков в лесу у озера, баня на дровах, лодки. Выберите даты и забронируйте онлайн.">
+<meta property="og:image" content="https://payoleg.github.io/shchuka-i-el/assets/og.png">
+<meta name="theme-color" content="#12302a">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+</head>
+<body class="p-index">
+<script>UI.header('index')</script>
+<main id="main">
+<section class="hero" id="hero">
+  <div class="scene" id="scene" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <h1>Щука в озере, ель за окном</h1>
+    <p>Пять домиков в лесу, баня на дровах и лодки у мостков. Выберите даты и посмотрите, что свободно.</p>
+    <button class="daynight" id="daynight" type="button" aria-pressed="false"><i></i><span>Включить ночь</span></button>
+  </div>
+</section>
+<div class="wrap"><form class="search" id="search">
+  <div id="s-dates" class="field"></div><div id="s-guests" class="field"></div>
+  <button class="btn" type="submit">Показать домики</button>
+</form></div>
+<section class="wrap sec">
+  <div class="sec-h"><h2>Пять домов, все разные</h2><a href="cabins.html">Все домики и цены</a></div>
+  <div class="mosaic" id="mosaic"></div>
+</section>
+<section class="day"><div class="wrap">
+  <h2>Как проходит день</h2>
+  <ol class="hours">
+    <li><b>6:40</b><h3>Туман и щука</h3><p>На рассвете клюёт лучше всего. Лодка и снасти ждут у мостков.</p></li>
+    <li><b>10:00</b><h3>Завтрак в дом</h3><p>Каша, сырники и чай из термоса. Приносим к крыльцу, не стучим.</p></li>
+    <li><b>17:00</b><h3>Баня топится</h3><p>Три часа на дровах, веники и дорожка прямо в озеро.</p></li>
+    <li><b>22:00</b><h3>Костёр</h3><p>Дрова сложены у кострища. Звёзд здесь видно больше, чем в городе.</p></li>
+  </ol>
+  <a class="btn btn-light" href="relax.html">Что можно добавить к отдыху</a>
+</div></section>
+<section class="wrap sec road">
+  <div><h2>Как забронировать</h2><p class="lead">Без звонков и ожидания ответа. Даты закрепляются сразу.</p></div>
+  <ol class="steps"><li><h3>Выберите даты</h3><p>Календарь показывает, какие ночи заняты. Цена считается сама.</p></li><li><h3>Добавьте баню или лодку</h3><p>Можно ничего не добавлять, итог виден до отправки.</p></li><li><h3>Получите номер брони</h3><p>По нему проверите подтверждение или отмените поездку.</p></li></ol>
+</section>
+</main>
+<script>UI.footer()</script>
+<script src="js/scene.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>

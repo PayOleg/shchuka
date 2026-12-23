@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Моя бронь | Щука и ель</title>
+<meta name="description" content="Проверка брони по номеру.">
+<meta property="og:title" content="Моя бронь | Щука и ель">
+<meta property="og:description" content="Проверка брони по номеру.">
+<meta property="og:image" content="https://payoleg.github.io/shchuka-i-el/assets/og.png">
+<meta name="theme-color" content="#12302a">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+</head>
+<body class="p-my">
+<script>UI.header('my')</script>
+<main id="main">
+<section class="wrap head narrow"><h1>Моя бронь</h1><p class="lead">Введите номер, который появился после бронирования. Для примера попробуйте 2044.</p>
+<form class="find" id="find" novalidate><label for="num">Номер брони</label><div><input id="num" inputmode="numeric" autocomplete="off" maxlength="6"><button class="btn" type="submit">Найти</button></div><p class="err" id="find-err" role="alert"></p></form>
+<div id="result" aria-live="polite"></div></section>
+</main>
+<script>UI.footer()</script>
+<script src="js/my.js"></script>
+</body>
+</html>
